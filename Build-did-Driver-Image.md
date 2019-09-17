@@ -1,4 +1,4 @@
-### Build a Docker image
+### Build a did Driver Image using Docker
 
 ```bash
 $ docker build -t  did-holo-resolver .
